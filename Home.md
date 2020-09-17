@@ -1,1 +1,1 @@
-Welcome to the CK2Plus_OLD wiki!
+Welcome to the CK2Plus wiki!
