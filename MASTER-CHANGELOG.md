@@ -1,9 +1,11 @@
 # 4.08
-Fixes reverting succession
-Fixes Matrilineal marriage
-Fixes pre-schism papal shenanigans
-Fixes permanent pregnancy (hopefully)
-Investiture fix
+
+## FIXES:
+* Fixes reverting succession
+* Fixes Matrilineal marriage
+* Fixes pre-schism papal shenanigans
+* Fixes permanent pregnancy (hopefully)
+* Investiture fix
 
 
 # 4.07.8
